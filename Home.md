@@ -34,7 +34,7 @@ This wiki serves as the central knowledge base for all projects developed under 
 * [What To Expect](What-To-Expect)
 * Installation Guide
 * Configuration Guide
-* Frequently Asked Questions
+* [Frequently Asked Questions](Frequently-Asked-Questions)
 * Troubleshooting
 
 ### 🤝 [Contributing](Contributing)
