@@ -102,15 +102,30 @@ Examples:
 * docs/setup-guide
 * art/new-icons
 
-Avoid committing directly to the main branch.
+**Avoid committing directly to the main branch.**
 
-## 3. Make Your Changes
+
+## 3. Open your Repository/Branch in Unity
+1. Download the [Unity Hub](https://unity.com/download).
+2. Follow the installation instructions.
+3. In the Unity Hub, go to **Installs** > **Install Editor** and select **Unity 6 (6000.0.76f1)**.
+
+---
+> **Important Note on Git LFS:** > If Git LFS (Large File Storage) is enabled, downloading the repository as a `.zip` file will **not** work in Unity. In that case, you must use a fully cloned local repository. If you are sure Git LFS is not enabled or you prefer another method, you can skip the steps below.
+---
+
+4. Download and install [GitHub Desktop](https://desktop.github.com/download/).
+5. Follow the instructions to log in to your GitHub account.
+6. Clone this repository via GitHub Desktop and open the project folder in Unity.
+
+
+## 4. Make Your Changes
 
 Keep changes focused and related to a specific purpose.
 
 Large contributions should be separated into multiple pull requests whenever possible.
 
-## 4. Test Your Changes
+## 5. Test Your Changes
 
 Before submitting:
 
@@ -119,7 +134,7 @@ Before submitting:
 * Test new features thoroughly.
 * Resolve obvious warnings and errors.
 
-## 5. Submit a Pull Request
+## 6. Submit a Pull Request
 
 Provide:
 
