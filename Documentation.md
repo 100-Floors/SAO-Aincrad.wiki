@@ -39,4 +39,14 @@ The game is in early development, therefore this is what's currently available. 
 
 # **Configuration Guide**
 # **Frequently Asked Questions**
+
+## **General**
+
+
+## **Installation**
+* **How do I download the game?**                                                                               
+  We have an installation guide which covers it step by step.
+
+## **Development**
+
 # **Troubleshooting**
