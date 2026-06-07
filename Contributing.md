@@ -12,6 +12,19 @@ Please remember that most projects within 100 Floors are developed by a small te
 
 We appreciate all contributions, but acceptance of contributions is at the discretion of project maintainers.
 
+## Requirements
+
+### Programming
+
+* Visual Studio Code/Visual Studio 2022
+* Unity Editor 6000.0.76f1 with `Microsoft Visual Studio Community 2022` & `Windows Build Support`
+* Discord Account (recommended)
+* A bit knowledge with C# (any help is good)
+
+### Modelling
+
+* Blender
+
 ---
 
 # Ways to Contribute
