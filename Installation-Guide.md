@@ -12,7 +12,7 @@
 
 ### Step Two: Scroll and find the newest release and download the zip
 
-<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/52fa48c1-bd82-42b9-b027-96d4c77aa0b7" />
+<img width="1200" height="750" alt="image" src="https://github.com/user-attachments/assets/52fa48c1-bd82-42b9-b027-96d4c77aa0b7" />
 
 
 ### Step Three: Open the download and extract the zip
