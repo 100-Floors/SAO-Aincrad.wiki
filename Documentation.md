@@ -52,3 +52,4 @@ The game is in early development, therefore this is what's currently available. 
 ## **Development**
 
 # **Troubleshooting**
+Troubleshooting guides will be added as the game develops.
