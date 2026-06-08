@@ -1,4 +1,4 @@
-Documentation is currently being worked on. Please check the individual pages below for available guides.
+Documentation is currently being worked on. Please check the individual sections below for available guides.
 # **What to expect**
 The game is in early development, therefore this is what's currently available. New content will be added over time.
 
