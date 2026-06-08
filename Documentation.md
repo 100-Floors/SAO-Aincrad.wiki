@@ -18,15 +18,17 @@ The game is in early development, therefore this is what's currently available. 
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/162d4064-585e-4487-912a-b32f65667fd7" />
 
 
-### **Step Two: Scroll and find the newest release and download the zip**
+### **Step Two: Scroll and find the newest release**
+
+### **Step Three: Download the zip-file**
 
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/52fa48c1-bd82-42b9-b027-96d4c77aa0b7" />
 
 
-### **Step Three: Open the download and extract the zip**
+### **Step Four: Open the download and extract the zip**
 
 
-### **Step Four: Run the game**
+### **Step Five: Run the game**
 
 *  Go to "Downloads" in your files and open the "Aincrad Folder." (Make sure you open the one that's not a zip file.)
 
